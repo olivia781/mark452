@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Club Name — Register</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <!-- Nav -->
+  <nav>
+    <div class="container">
+      <a href="index.html" class="nav-logo">ClubName</a>
+      <ul class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="events.html">Events</a></li>
+        <li><a href="team.html">Team</a></li>
+        <li><a href="register.html">Join Us</a></li>
+      </ul>
+      <button class="hamburger" aria-label="Menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- Register Hero -->
+  <section class="hero">
+    <div class="container">
+      <span class="badge">Get Involved</span>
+      <h1>Join the Club</h1>
+      <p>Fill out the form below to sign up for updates, event invites, and everything we have planned.</p>
+    </div>
+  </section>
+
+  <!-- Registration Form -->
+  <section style="padding-top: 0;">
+    <div class="container">
+      <div class="form-wrapper">
+        <form id="register-form">
+          <div class="form-group">
+            <label for="name">Full Name</label>
+            <input type="text" id="name" name="name" placeholder="Your name" required>
+          </div>
+          <div class="form-group">
+            <label for="email">Email Address</label>
+            <input type="email" id="email" name="email" placeholder="you@example.com" required>
+          </div>
+          <div class="form-group">
+            <label for="program">Program of Study</label>
+            <input type="text" id="program" name="program" placeholder="e.g. Marketing, Computer Science">
+          </div>
+          <div class="form-group">
+            <label for="year">Year of Study</label>
+            <select id="year" name="year">
+              <option value="" disabled selected>Select your year</option>
+              <option value="1">1st Year</option>
+              <option value="2">2nd Year</option>
+              <option value="3">3rd Year</option>
+              <option value="4">4th Year</option>
+              <option value="grad">Graduate</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <label for="interest">Why do you want to join?</label>
+            <textarea id="interest" name="interest" placeholder="Tell us a bit about your interest..."></textarea>
+          </div>
+          <button type="submit" class="btn btn-primary">Join Now</button>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <div class="container">
+      <p>&copy; 2026 ClubName — Concordia University</p>
+      <ul class="footer-links">
+        <li><a href="about.html">About</a></li>
+        <li><a href="events.html">Events</a></li>
+        <li><a href="register.html">Join</a></li>
+      </ul>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
